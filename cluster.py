@@ -30,7 +30,7 @@ def embed_files(
     in_ext: str = ".txt",
     out_ext: str = ".json",
     model: str = "text-embedding-v4",
-    dims: int = 3072,
+    dims: int = 1024,
     overwrite: bool = False,
 ) -> list[str]:
     """Embed numbered text files and save the complete JSON responses."""
