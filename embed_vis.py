@@ -29,8 +29,8 @@ DATA_DIR = "./data_json"          # Directory containing the embedding JSON file
 FILE_TEMPLATE = "json{}.json"     # Filename template, e.g., json1.json and json2.json.
 SELECTED_FILE_IDS = [1,2,4,5,6,7,8,10,12,13,14,15,18,19,20,21,22,27,28,32,37,38,39,40,47,52,54,55,64,67,72,76,77,79,80,81,83,86,88,89,90,91,93,94,95,97,98,100,101,105,106,108,111,112,113,115,116,117,118,122,123,124,125,126,127,128,130,131,132,133,135,136,137,139,146,148,149,151,153,154,156,160]  # Only cluster files matching these numeric IDs.
 
-TARGET_DIM = 2048                 # Embedding dimension; vectors are truncated or zero-padded as needed.
-PCA_DIM = 2048
+TARGET_DIM = 1024                 # Embedding dimension; vectors are truncated or zero-padded as needed.
+PCA_DIM = 1024
 RESULT_CSV = "tsne_kmeans_results.csv"
 PLOT_PNG = "tsne_clusters.png"
 RANDOM_STATE = 42
