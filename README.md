@@ -4,7 +4,7 @@ This repository contains the code and derived JSON data used for literature mapp
 
 > **Tumour-driven cellular reprogramming of adipose lipid metabolism in cancer cachexia**
 
-The manuscript is currently under peer review. Additional methodological details, analyses, and interpretation will be disclosed in the published article. This repository will be updated after publication.
+The article was published online in *Cellular & Molecular Biology Letters* on 15 December 2026 and is available open access.
 
 ## Repository contents
 
@@ -26,7 +26,7 @@ python embed_vis.py
 
 ## Citation
 
-The complete citation and DOI will be added after publication.
+*Tumour-driven cellular reprogramming of adipose lipid metabolism in cancer cachexia*. *Cellular & Molecular Biology Letters* (2026). DOI: [10.1186/s11658-026-01067-8](https://doi.org/10.1186/s11658-026-01067-8).
 
 ## License
 
